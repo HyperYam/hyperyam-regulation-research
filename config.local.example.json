@@ -1,0 +1,25 @@
+{
+  "host": "127.0.0.1",
+  "port": 8480,
+  "data_dir": "./.local/data",
+  "tokens_file": "./.local/tokens.json",
+  "approvals_file": "./.local/approvals.json",
+  "originals_dir": null,
+  "max_body_bytes": 262144,
+  "rate_per_s": 20.0,
+  "rate_burst": 40,
+  "demo_rate_per_s": 0.2,
+  "demo_rate_burst": 3,
+  "failed_auth_per_min": 10,
+  "max_inflight": 32,
+  "socket_timeout_s": 10,
+  "limits": {
+    "max_agents": 1000,
+    "max_links_per_agent": 16,
+    "max_sessions_per_user": 5,
+    "max_sessions_total": 200,
+    "session_idle_ttl_s": 3600,
+    "session_log_bytes": 50000000,
+    "min_valid_fraction": 0.5
+  }
+}

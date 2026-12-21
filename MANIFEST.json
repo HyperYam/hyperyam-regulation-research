@@ -1,0 +1,114 @@
+{
+  "name": "HyperYam Regulation",
+  "version": "0.1.1-experimental",
+  "license": "MIT",
+  "apiContract": 1,
+  "referenceCopy": {
+    "file": "originals/python_regulation_v2/replikation/lecha_regulation_v2_original_unmodified.py",
+    "change": "Only the default --out destination uses a relative path (./out); algorithm unchanged.",
+    "checksumPinFile": "server_private/hyperyam_regulation/params.py",
+    "parameterFileUnchanged": true
+  },
+  "files": [
+    {
+      "file": "LICENSE",
+      "sha256": "6561d8c6a19310ca82e5280f3ff455cfd51ed6325dc170d4f20e6f3e1b0a92d7"
+    },
+    {
+      "file": "README.md",
+      "sha256": "90354f0bd55e1f2b5f8045471f4ff71a03245e2d5663538d4b5192323c0d0d08"
+    },
+    {
+      "file": "SECURITY.md",
+      "sha256": "1aef19697535153e475af514aa5bbb83b8daf06ee81433bea675c40033f7f0b8"
+    },
+    {
+      "file": "THIRD_PARTY_NOTICES.md",
+      "sha256": "76f5aef65e9884c0e5dc134178ea50d59759a2c6de244be12777b6f8c0104bc0"
+    },
+    {
+      "file": "config.local.example.json",
+      "sha256": "add812068b7d14a58cf55238b11ed17868f630ddcfa1647b051e573224ab1a0a"
+    },
+    {
+      "file": "originals/python_regulation_v2/parameter/out4_best.json",
+      "sha256": "d4cc0d5b4cbdeb835c29daa39f4dc4ce820332fadb5d122b1ae2dd5e715a1d1e"
+    },
+    {
+      "file": "originals/python_regulation_v2/replikation/lecha_regulation_v2_original_unmodified.py",
+      "sha256": "84ec0f10c43eca8633b75f6b4143092e1e58c0e40569a1fd2d254f2cab9b3d5a"
+    },
+    {
+      "file": "public/docs/API_SPECIFICATION.md",
+      "sha256": "301b25131b8bc944f0f42f149ec19de5db4d3fc46a5356b52b1f0c2f35da32fd"
+    },
+    {
+      "file": "public/docs/DEVELOPER_QUICKSTART.md",
+      "sha256": "f1f0910aebff6bf90e2ab5f7c8a42e80542ea1bd2b68c3fc55616d408caa563c"
+    },
+    {
+      "file": "public/docs/REGULATION_APPROVAL_PROCESS.md",
+      "sha256": "9ee11413cb949be2e26ef65a556e1ff74207f5dbeeb22a0dd9bdbf3b5d396b56"
+    },
+    {
+      "file": "public/example_client/example_demo.py",
+      "sha256": "79c21025e003ef8f678aef022f82140f7909b7f153c726a4c2723c1dc8413403"
+    },
+    {
+      "file": "public/example_client/example_run.py",
+      "sha256": "fd5bf594acebdb10e4c925af6700bd97fed23d88c2cdeae7cf7e9ce7958a523e"
+    },
+    {
+      "file": "public/example_client/hyperyam_client.py",
+      "sha256": "e6556d1ec533c9c1b1eedf80ece4a9613eabbfa42399c1ff767947769250c6f6"
+    },
+    {
+      "file": "requirements.txt",
+      "sha256": "5c12d85e7c08038d1dd9ffbf8119d12ce808885230a47e2bf65dcd9f114659d5"
+    },
+    {
+      "file": "server_private/hyperyam_regulation/__init__.py",
+      "sha256": "4840ab5f154ba53bc2eafdb8e6ef98dc8206ff2c52711c54fd9ec35d67874523"
+    },
+    {
+      "file": "server_private/hyperyam_regulation/api.py",
+      "sha256": "2e4c4a1e52e302c20103e511bf1fb54b3dcd9646fc2a9979de62bf713b431212"
+    },
+    {
+      "file": "server_private/hyperyam_regulation/approvals.py",
+      "sha256": "d482181c30d54233a42abb46a572cd857acfc66716224e0b747ef45addecdc1f"
+    },
+    {
+      "file": "server_private/hyperyam_regulation/core.py",
+      "sha256": "9240dd56df79bbb884aada9e439b126c582789db77142e57ba23b6891483d334"
+    },
+    {
+      "file": "server_private/hyperyam_regulation/demo.py",
+      "sha256": "9a7d9eaa6b998e0d83b95b226b61dd69fa5c4effc469fb72ce3645bb99cbcbf6"
+    },
+    {
+      "file": "server_private/hyperyam_regulation/params.py",
+      "sha256": "f1cc99ca0e5246a300021c44cff8016e3eb19aa6ba951577adceecbca7966424"
+    },
+    {
+      "file": "server_private/hyperyam_regulation/session.py",
+      "sha256": "14a76f3c01ba1065951c01256fd1814a34d019ffb8525be970396aaeb51c2b60"
+    },
+    {
+      "file": "server_private/hyperyam_regulation/tokens.py",
+      "sha256": "36b0477a1b2c8eaaba62ff854a51cee65421c91012c49e154eba5c09a31c8c68"
+    },
+    {
+      "file": "server_private/manage_approvals.py",
+      "sha256": "69c44269d272c396c6dbc16ec2936d3644d4148193c560295837bd48eec1b2fa"
+    },
+    {
+      "file": "server_private/manage_tokens.py",
+      "sha256": "424683e06aedf5324451bbbd91f25b8c0ab20d8c5d06d8fa52d947f34be7aaf3"
+    },
+    {
+      "file": "server_private/run_server.py",
+      "sha256": "16ee6e8757927cfe58975bff0fe2a72b6ebc8b0f039756e8061c13cadaeede55"
+    }
+  ]
+}
