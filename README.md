@@ -2,6 +2,9 @@
 
 **0.1.1-experimental · Research Release · API contract 1**
 
+**[Official Website](https://hyperyam.com) | [Research Portfolio & Benchmark Highlights](./RESEARCH_PORTFOLIO.md)**
+
+
 HyperYam is an independent, solo-led technology development project using AI-assisted software engineering and experimental evaluation.
 
 This package provides a portable local Linux Regulation API, example clients, selected reference files and developer documentation. The API accepts observations and returns proposed regulation decisions. Observation is the default operating mode; active regulation still requires the local operator's explicit approval of the independent measurement source. The build is experimental. Effectiveness for real LLM fleets and suitability for production or safety-critical use have not been established.
